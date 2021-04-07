@@ -1,4 +1,4 @@
-## Stavy vinkulacie
+### Stavy vinkulacie
 
 * Draft - 0
 * Pending confirmation - 1 
