@@ -1,9 +1,9 @@
 ### Stavy vinkulacie
 
 * Draft - 0
-* Pending confirmation - 1 
-* Waiting for funds - 2
-* Pending verification - 3
-* Verified - 4 [END]
-* Dismissed - 5 [END] 
-* Canceled - 6 [END]
+* Pending confirmation - 1 (Waiting for confirmation of all parties)
+* Waiting for funds - 2 (Waiting for buyer's funds)
+* Pending verification - 3 (Waiting for verifier to verify transaction)
+* Verified - 4 [END] (Triggers money transfer to seller)
+* Dismissed - 5 [END] (Triggers money transfer to buyer)
+* Canceled - 6 [END] (Triggers money transfer to buyer if necessary & pays fees)
